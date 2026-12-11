@@ -64,6 +64,22 @@
         "descripcion": "Parametric multi-storey buildings and industrial sheds in Grasshopper, to SAP2000, ETABS and Revit.",
         "puntos": ["Buildings with V, inverted-V and alternating bracing", "Sheds with interior columns on a grid", "AISC and European sections; on to Revit with Dynamo"]
       }
+    },
+    {
+      "id": "ingenieria-rvt",
+      "nombre": "Ingeniería RVT",
+      "tipo": "plugin",
+      "color": "#F472B6",
+      "plataforma": "Revit 2021–2027 · AECOM Digital",
+      "version": "2.0.0.5",
+      "es": {
+        "descripcion": "El plugin de Revit de AECOM Digital: pórticos hacia ETABS y SAP2000, y más herramientas.",
+        "puntos": ["Building Frame: edificios multipiso y naves con vista 3D en vivo", "Envía el modelo a ETABS o SAP2000 con perfiles AISC o europeos", "Se instala desde Structures Hub sin permisos de administrador"]
+      },
+      "en": {
+        "descripcion": "AECOM Digital's Revit plugin: frames to ETABS and SAP2000, and more tools.",
+        "puntos": ["Building Frame: multi-storey buildings and sheds with a live 3D view", "Sends the model to ETABS or SAP2000 with AISC or European sections", "Installs from Structures Hub without admin rights"]
+      }
     }
   ]
 }
