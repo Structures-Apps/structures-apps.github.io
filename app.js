@@ -268,7 +268,7 @@ function pintarDemo() {
   $("#demo-vhub").textContent = "v" + ds.hub.inst;
   $("#demo-vhub").classList.toggle("nueva", ds.hubNueva);
   $("#demo-seg-apps").innerHTML = `${esc(dt("apps"))} <i>3</i>`;
-  $("#demo-seg-plugins").innerHTML = `${esc(dt("plugins"))} <i>1</i>`;
+  $("#demo-seg-plugins").innerHTML = `${esc(dt("plugins"))} <i>2</i>`;
   $("#demo-titulo").textContent = `${dt("apps")} · 3`;
   $("#demo-filtros").innerHTML = `<i class="on">${esc(dt("todas"))}</i><i>${esc(dt("instaladas"))}</i><i>${esc(dt("con_act"))}</i>`;
   const todo = $("#demo-todo");
